@@ -2186,9 +2186,9 @@ document.documentElement.classList.add('js');
       ' if(uMode<.5)pos=home;',
       ' vec2 cl=pos/uBox*2.-1.;gl_Position=on<.01?vec4(2.,2.,0.,1.):vec4(cl.x,-cl.y,0.,1.);',
       ' float var1=mix(1.,.62+aSeed*.76,e);',
-      ' gl_PointSize=uMode<.5?uSize*uDpr*1.25:uSize*uDpr*persp*var1*1.32*(1.-e*.1);',
+      ' gl_PointSize=uMode<.5?uSize*uDpr*1.7:uSize*uDpr*persp*var1*1.32*(1.-e*.1);',
       ' vC=aCol*(1.12+lift*.3+e*.1)+vec3(.0,.02,.05)*e;',
-      ' vA=uMode<.5?on*(.55+.35*e):on*(1.-clamp(uP*1.2,0.,1.));}'].join('\n');
+      ' vA=uMode<.5?on:on*(1.-clamp(uP*1.2,0.,1.));}'].join('\n');
     var fs=['precision mediump float;varying vec3 vC;varying float vA;',
       'void main(){float d=length(gl_PointCoord-.5);float a=smoothstep(.5,.34,d);if(a<.02)discard;gl_FragColor=vec4(vC,a*vA);}'].join('\n');
     var qvs='attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;v.y=1.-v.y;gl_Position=vec4(p,0.,1.);}';
@@ -3341,9 +3341,9 @@ window.__ddMode='B';
       ' if(uMode<.5)pos=home;',
       ' vec2 cl=pos/uBox*2.-1.;gl_Position=on<.01?vec4(2.,2.,0.,1.):vec4(cl.x,-cl.y,0.,1.);',
       ' float var1=mix(1.,.62+aSeed*.76,e);',
-      ' gl_PointSize=uMode<.5?uSize*uDpr*1.25:uSize*uDpr*persp*var1*1.32*(1.-e*.1);',
+      ' gl_PointSize=uMode<.5?uSize*uDpr*1.7:uSize*uDpr*persp*var1*1.32*(1.-e*.1);',
       ' vC=aCol*(1.12+lift*.3+e*.1)+vec3(.0,.02,.05)*e;',
-      ' vA=uMode<.5?on*(.55+.35*e):on*(1.-clamp(uP*1.2,0.,1.));}'].join('\n');
+      ' vA=uMode<.5?on:on*(1.-clamp(uP*1.2,0.,1.));}'].join('\n');
     var fs=['precision mediump float;varying vec3 vC;varying float vA;',
       'void main(){float d=length(gl_PointCoord-.5);float a=smoothstep(.5,.34,d);if(a<.02)discard;gl_FragColor=vec4(vC,a*vA);}'].join('\n');
     var qvs='attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;v.y=1.-v.y;gl_Position=vec4(p,0.,1.);}';

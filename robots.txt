@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portifoliogustavopires.netlify.app/sitemap.xml

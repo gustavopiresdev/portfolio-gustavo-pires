@@ -1,0 +1,13 @@
+PORTFÓLIO GUSTAVO PIRES: COMO PUBLICAR NA NETLIFY
+
+1. Entre em app.netlify.com > Add new site > Deploy manually.
+2. Arraste esta pasta inteira (portfolio-gustavo-pires) para a área de upload.
+3. Se for atualizar o site que já está no ar, use Deploys > arraste a pasta no site "portifoliogustavopires".
+   O endereço fica https://portifoliogustavopires.netlify.app
+
+Se usar outro nome ou um domínio próprio, troque https://portifoliogustavopires.netlify.app
+pelo endereço novo em 3 arquivos: index.html (tags og:url, og:image, twitter:image e canonical),
+robots.txt e sitemap.xml. Sem isso, a prévia do link no WhatsApp não mostra a imagem.
+
+Versão em inglês: o mesmo endereço com ?lang=en no final.
+Modo leve forçado (para testar celular fraco): ?lite no final.
